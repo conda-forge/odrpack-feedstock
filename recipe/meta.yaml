@@ -1,5 +1,5 @@
 {% set name = "odrpack" %}
-{% set version = "0.8.0" %}
+{% set version = "0.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/odrpack-{{ version }}.tar.gz
-  sha256: 3f2d22c45d4be9a54168fcfe80f078758f96517a3fed7f12f23053570a473d77
+  sha256: e1727382e79d9da48e07d7de5d848d6bc528ac6692d754eb15a6677d0cd49c85
 
 build:
   number: 0
